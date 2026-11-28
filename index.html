@@ -1,29 +1,108 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="es">
 
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <title>JS Bin</title>
-  </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualización de Datos</title>
 
-  <body>
-    <h1>Hola Mundo !!</h1>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 30px;
+        }
 
-    <h1>RawGraphs</h1>
-    <object type="image/svg+xml" data="sankey.svg"></object>
-    <object type="image/svg+xml" data="bump.svg"></object>
+        h1 {
+            color: #6495ED;
+            text-align: center;
+        }
 
-    <h1>Flourish</h1>
-    <div class="flourish-embed flourish-chart" data-src="visualisation/31070024">
-      <script src="https://public.flourish.studio/resources/embed.js"></script>
-      <noscript>
-        <img src="https://public.flourish.studio/visualisation/31070024/thumbnail" width="100%" alt="chart visualization" />
-      </noscript>
+        h2 {
+            color: #333333;
+        }
+
+        .contenedor {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .grafico {
+            width: 100%;
+            margin-bottom: 40px;
+        }
+
+        object {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .flourish-embed {
+            width: 100%;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Hola Mundo !!</h1>
+
+        <h1>RAWGraphs</h1>
+
+        <h2>Gráfico 1: Sankey Diagram</h2>
+
+        <div class="grafico">
+            <object type="image/svg+xml" data="./sankey.svg">
+                No se pudo cargar el gráfico Sankey.
+            </object>
+        </div>
+
+        <h2>Gráfico 2: Bump Chart</h2>
+
+        <div class="grafico">
+            <object type="image/svg+xml" data="./bump.svg">
+                No se pudo cargar el gráfico Bump.
+            </object>
+        </div>
+
+        <h1>Flourish</h1>
+
+        <h2>Gráfico 3: Flourish</h2>
+
+        <div class="grafico">
+            <div class="flourish-embed flourish-chart"
+                 data-src="visualisation/31070024">
+                <noscript>
+                    <img src="https://public.flourish.studio/visualisation/31070024/thumbnail"
+                         width="100%"
+                         alt="Gráfico Flourish 1">
+                </noscript>
+            </div>
+        </div>
+
+        <h2>Gráfico 4: Flourish</h2>
+
+        <div class="grafico">
+            <div class="flourish-embed flourish-chart"
+                 data-src="visualisation/31070413">
+                <noscript>
+                    <img src="https://public.flourish.studio/visualisation/31070413/thumbnail"
+                         width="100%"
+                         alt="Gráfico Flourish 2">
+                </noscript>
+            </div>
+        </div>
+
     </div>
-    <div class="flourish-fallback" data-for="visualisation/31070024">
-      <a href="https://public.flourish.studio/visualisation/31070024/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31070024/visualisation.json?ref=embed-script</a>
-    </div>
-<div class="flourish-embed flourish-chart" data-src="visualisation/31070413"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31070413/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31070413"><a href="https://public.flourish.studio/visualisation/31070413/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31070413/visualisation.json?ref=embed-script</a></div>  </body>
+
+    <script src="https://public.flourish.studio/resources/embed.js"></script>
+
+</body>
 
 </html>
+
