@@ -3,106 +3,47 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Visualización de Datos</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: white;
-            margin: 30px;
-        }
-
-        h1 {
-            color: #6495ED;
-            text-align: center;
-        }
-
-        h2 {
-            color: #333333;
-        }
-
-        .contenedor {
-            max-width: 1200px;
-            margin: auto;
-        }
-
-        .grafico {
-            width: 100%;
-            margin-bottom: 40px;
-        }
-
-        object {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
-
-        .flourish-embed {
-            width: 100%;
-        }
-    </style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualización de Datos</title>
 </head>
 
 <body>
 
-    <div class="contenedor">
+  <h1>Hola Mundo !!</h1>
 
-        <h1>Hola Mundo !!</h1>
+  <h1>RAWGraphs</h1>
 
-        <h1>RAWGraphs</h1>
+  <h2>Sankey Diagram</h2>
 
-        <h2>Gráfico 1: Sankey Diagram</h2>
+  <object type="image/svg+xml"
+          data="./sankey.svg"
+          width="100%">
+  </object>
 
-        <div class="grafico">
-            <object type="image/svg+xml" data="./sankey.svg">
-                No se pudo cargar el gráfico Sankey.
-            </object>
-        </div>
+  <h2>Bump Chart</h2>
 
-        <h2>Gráfico 2: Bump Chart</h2>
+  <object type="image/svg+xml"
+          data="./bump_corregido.svg"
+          width="100%">
+  </object>
 
-        <div class="grafico">
-            <object type="image/svg+xml" data="./bump_corregido.svg">
-                No se pudo cargar el gráfico Bump.
-            </object>
-        </div>
+  <h1>Flourish</h1>
 
-        <h1>Flourish</h1>
+  <h2>Gráfico 1</h2>
 
-        <h2>Gráfico 3: Flourish</h2>
+  <div class="flourish-embed flourish-chart"
+       data-src="visualisation/31070024">
+  </div>
 
-        <div class="grafico">
-            <div class="flourish-embed flourish-chart"
-                 data-src="visualisation/31070024">
-                <noscript>
-                    <img src="https://public.flourish.studio/visualisation/31070024/thumbnail"
-                         width="100%"
-                         alt="Gráfico Flourish 1">
-                </noscript>
-            </div>
-        </div>
+  <h2>Gráfico 2</h2>
 
-        <h2>Gráfico 4: Flourish</h2>
+  <div class="flourish-embed flourish-chart"
+       data-src="visualisation/31070413">
+  </div>
 
-        <div class="grafico">
-            <div class="flourish-embed flourish-chart"
-                 data-src="visualisation/31070413">
-                <noscript>
-                    <img src="https://public.flourish.studio/visualisation/31070413/thumbnail"
-                         width="100%"
-                         alt="Gráfico Flourish 2">
-                </noscript>
-            </div>
-        </div>
-
-    </div>
-
-    <script src="https://public.flourish.studio/resources/embed.js"></script>
+  <script src="https://public.flourish.studio/resources/embed.js"></script>
 
 </body>
 
 </html>
-
