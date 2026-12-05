@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Visualización de Datos</title>
 
   <style>
@@ -43,7 +45,14 @@
       border-top: 1px solid #dddddd;
       margin: 40px 0;
     }
+
+    tableau-viz {
+      display: block;
+      width: 100%;
+      height: 825px;
+    }
   </style>
+
 </head>
 
 <body>
@@ -58,14 +67,16 @@
 
     <h2>Sankey Diagram</h2>
 
-    <object type="image/svg+xml"
-            data="./sankey.svg">
+    <object
+      type="image/svg+xml"
+      data="./sankey.svg">
     </object>
 
     <h2>Bump Chart</h2>
 
-    <object type="image/svg+xml"
-            data="./bump_corregido.svg">
+    <object
+      type="image/svg+xml"
+      data="./bump_corregido.svg">
     </object>
 
   </section>
@@ -80,14 +91,16 @@
 
     <h2>Gráfico 1</h2>
 
-    <div class="flourish-embed flourish-chart"
-         data-src="visualisation/31070024">
+    <div
+      class="flourish-embed flourish-chart"
+      data-src="visualisation/31070024">
     </div>
 
     <h2>Gráfico 2</h2>
 
-    <div class="flourish-embed flourish-chart"
-         data-src="visualisation/31070413">
+    <div
+      class="flourish-embed flourish-chart"
+      data-src="visualisation/31070413">
     </div>
 
   </section>
@@ -113,30 +126,40 @@
 
   </section>
 
+  <hr>
+
+  <!-- Tableau Public -->
+
+  <section>
+
+    <h1>Tableau Public</h1>
+
+    <h2>Fuel Prices in Buenos Aires</h2>
+
+    <tableau-viz
+      id="tableauViz"
+      src="https://public.tableau.com/views/MapadeCABAdepreciodenafta/Hoja2"
+      width="100%"
+      height="825"
+      toolbar="bottom"
+      hide-tabs>
+    </tableau-viz>
+
+  </section>
+
   <!-- Script de Flourish -->
 
-  <script src="https://public.flourish.studio/resources/embed.js"></script>
-<hr>
+  <script
+    src="https://public.flourish.studio/resources/embed.js">
+  </script>
 
-<!-- Tableau Public -->
+  <!-- Script de Tableau Public -->
 
-<section>
+  <script
+    type="module"
+    src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js">
+  </script>
 
-  <h1>Tableau Public</h1>
-
-  <h2>Fuel Prices in Buenos Aires</h2>
-
- <div class='tableauPlaceholder' id='viz1796487068009' style='position: relative'><noscript><a href='#'><img alt='Hoja 2 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ma&#47;MapadeCABAdepreciodenafta&#47;Hoja2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='MapadeCABAdepreciodenafta&#47;Hoja2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ma&#47;MapadeCABAdepreciodenafta&#47;Hoja2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='es-ES' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1796487068009');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
-
-</section>
-
-<!-- Script de Flourish -->
-
-<script src="https://public.flourish.studio/resources/embed.js"></script>
-
-</body>
-
-</html>
 </body>
 
 </html>
