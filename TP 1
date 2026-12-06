@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Una década caminando</title>
+
+  <style>
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 25px;
+      background-color: #FFFFFF;
+      color: #243447;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #243447;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .subtitulo {
+      font-size: 18px;
+      color: #64748B;
+      text-align: center;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    .leyenda {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      margin-top: 25px;
+      margin-bottom: 25px;
+      font-size: 14px;
+      color: #374151;
+    }
+
+    .leyenda-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .color-leyenda {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .verde {
+      background-color: #217A56;
+    }
+
+    .rojo {
+      background-color: #C84B45;
+    }
+
+    .gris {
+      background-color: #A6B5C3;
+    }
+
+    .grafico {
+      width: 100%;
+      margin: 20px auto;
+    }
+
+    .grafico img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .titulo-eje {
+      font-size: 14px;
+      color: #374151;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .fuente {
+      font-size: 12px;
+      color: #64748B;
+      line-height: 1.6;
+      margin-top: 25px;
+      padding-top: 15px;
+      border-top: 1px solid #E5E7EB;
+    }
+
+    .interpretacion {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #F8FAFC;
+      border-left: 4px solid #A6B5C3;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    .interpretacion h2 {
+      font-size: 20px;
+      color: #243447;
+      margin-top: 0;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 12px;
+      color: #94A3B8;
+    }
+
+    @media (max-width: 600px) {
+
+      body {
+        padding: 15px;
+        margin: 10px auto;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      .subtitulo {
+        font-size: 15px;
+      }
+
+      .leyenda {
+        gap: 15px;
+        font-size: 12px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <main>
+
+    <!-- TITULO PRINCIPAL -->
+
+    <h1>Una década caminando</h1>
+
+    <!-- SUBTITULO -->
+
+    <p class="subtitulo">
+      Distribución anual de los pasos diarios registrados
+      mediante iPhone entre 2017 y 2026.
+    </p>
+
+    <!-- LEYENDA PERSONALIZADA -->
+
+    <div class="leyenda">
+
+      <div class="leyenda-item">
+        <span class="color-leyenda verde"></span>
+        <span>2019: máxima mediana</span>
+      </div>
+
+      <div class="leyenda-item">
+        <span class="color-leyenda rojo"></span>
+        <span>2020: inicio de la pandemia</span>
+      </div>
+
+      <div class="leyenda-item">
+        <span class="color-leyenda gris"></span>
+        <span>Otros años</span>
+      </div>
+
+    </div>
+
+    <!-- GRAFICO RAWGRAPHS -->
+
+    <div class="grafico">
+
+      <img
+        src="boxplot_pasos.svg"
+        alt="Diagrama de cajas de pasos diarios por año,
+        entre 2017 y 2026">
+
+    </div>
+
+    <!-- TITULO DEL EJE HORIZONTAL -->
+
+    <p class="titulo-eje">Año</p>
+
+    <!-- FUENTE DE DATOS -->
+
+    <div class="fuente">
+
+      <strong>Fuente:</strong>
+      Registros personales de Apple Health obtenidos mediante iPhone.
+
+      <br>
+
+      <strong>Metodología:</strong>
+      Los registros fueron agrupados por día.
+      Se excluyeron los días con más de 15.000 pasos
+      para facilitar la visualización.
+
+      <br>
+
+      <strong>Visualización:</strong>
+      Box Plot realizado con RAWGraphs 2.1.
+
+      <br>
+
+      <strong>Nota:</strong>
+      Los años 2017 y 2026 corresponden a períodos incompletos.
+
+    </div>
+
+    <!-- INTERPRETACION DEL GRAFICO -->
+
+    <div class="interpretacion">
+
+      <h2>Interpretación de los resultados</h2>
+
+      <p>
+        La distribución anual de los pasos diarios permite
+        identificar cambios en los patrones de actividad física
+        a lo largo del período analizado.
+      </p>
+
+      <p>
+        El año 2019 presenta la mayor mediana de pasos diarios,
+        mientras que en 2020 se observa una disminución de la
+        actividad física, coincidente temporalmente con el inicio
+        de la pandemia de COVID-19.
+      </p>
+
+      <p>
+        La utilización selectiva del color permite destacar
+        estos dos períodos y facilita la comparación con
+        los restantes años.
+      </p>
+
+    </div>
+
+  </main>
+
+  <footer>
+    Ricardo Aníbal Cheluja |
+    Visualización de Datos | ITBA | 2026
+  </footer>
+
+</body>
+
+</html>
